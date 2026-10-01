@@ -4,72 +4,89 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Services - DAISON INDUSTRIES</title>
-    <!-- Bootstrap 5 CSS -->
+    
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons -->
+
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="styles.css">
+   
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="d-flex flex-column min-vh-100 bg-white">
 
-    
-    <header class="services-header-container mb-5">
-        <a href="index.html" class="btn btn-outline-secondary btn-sm mb-3">
-        <i class="bi bi-arrow-left me-1"></i> Back to Home
-    </a>
-        <h1 class="display-4 services-title text-dark">Services</h1>
-        <p class="lead text-muted mt-2 mb-0">Explore our available supports</p>
+   
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container justify-content-center">
+            <div class="d-flex flex-column flex-lg-row align-items-center w-100 justify-content-center">
+                <a class="navbar-brand fw-bold me-lg-4 mb-2 mb-lg-0 text-center" href="index.html">DAISON INDUSTRIES</a>
+                <div class="navbar-nav d-flex flex-row justify-content-center gap-3">
+                    <a class="nav-link" href="Index.html">Home</a>
+                    <a class="nav-link" href="About.html">About</a>
+                
+                    <a class="nav-link active" aria-current="page" href="Services.html">Services</a>
+                    <a class="nav-link" href="Index.html#gallery">Gallery</a>
+                    <a class="nav-link" href="Contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+  
+    <header class="bg-light py-5 border-bottom mb-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold text-dark">Services</h1>
+            <p class="lead text-muted mx-auto" style="max-width: 600px;">
+                Explore our available support channels and operational services.
+            </p>
+        </div>
     </header>
 
     
     <main class="container my-auto pb-5">
-       
         <div class="row justify-content-center g-4">
             
-           
+            
             <div class="col-12 col-md-4 d-flex align-items-stretch">
-                <div class="card service-card w-100 shadow-sm p-4 text-center d-flex flex-column justify-content-between">
+                <div class="card shadow-sm border-0 p-4 rounded-4 text-center w-100 d-flex flex-column justify-content-between">
                     <div>
-                        <div class="icon-circle bg-primary-subtle text-primary d-inline-flex align-items-center justify-content-center mb-3">
-                            <i class="bi bi-headset fs-3"></i>
+                        <div class="bg-primary-subtle text-primary p-3 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                            <i class="bi bi-headset fs-2"></i>
                         </div>
-                        <h2 class="h5 card-title text-dark font-weight-bold mb-2">Customer Care</h2>
-                        <p class="card-text text-muted small mb-4">Get support for your account, orders, and general inquiries from our support team.</p>
+                        <h2 class="h5 fw-bold text-dark mb-2">Customer Care</h2>
+                        <p class="text-secondary small mb-4">Get direct assistance for account management, inquiries, and general support from our customer care team.</p>
                     </div>
-                    <button class="btn btn-primary w-100" onclick="handleCustomerCare()">
+                    <button class="btn btn-primary btn-lg w-100" onclick="handleCustomerCare()">
                         Customer Care
                     </button>
                 </div>
             </div>
 
-           
+            
             <div class="col-12 col-md-4 d-flex align-items-stretch">
-                <div class="card service-card w-100 shadow-sm p-4 text-center d-flex flex-column justify-content-between">
+                <div class="card shadow-sm border-0 p-4 rounded-4 text-center w-100 d-flex flex-column justify-content-between">
                     <div>
-                        <div class="icon-circle bg-primary-subtle text-primary d-inline-flex align-items-center justify-content-center mb-3">
-                            <i class="bi bi-file-earmark-text fs-3"></i>
+                        <div class="bg-primary-subtle text-primary p-3 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                            <i class="bi bi-file-earmark-text fs-2"></i>
                         </div>
-                        <h2 class="h5 card-title text-dark font-weight-bold mb-2">Document Request</h2>
-                        <p class="card-text text-muted small mb-4">Request technical specifications, product manuals, certificates, or billing documents.</p>
+                        <h2 class="h5 fw-bold text-dark mb-2">Document Request</h2>
+                        <p class="text-secondary small mb-4">Request technical specifications, compliance manuals, certificates, or official billing documents.</p>
                     </div>
-                    <button class="btn btn-primary w-100" onclick="handleDocumentRequest()">
+                    <button class="btn btn-primary btn-lg w-100" onclick="handleDocumentRequest()">
                         Document Request
                     </button>
                 </div>
             </div>
 
-            
+          
             <div class="col-12 col-md-4 d-flex align-items-stretch">
-                <div class="card service-card w-100 shadow-sm p-4 text-center d-flex flex-column justify-content-between">
+                <div class="card shadow-sm border-0 p-4 rounded-4 text-center w-100 d-flex flex-column justify-content-between">
                     <div>
-                        <div class="icon-circle bg-primary-subtle text-primary d-inline-flex align-items-center justify-content-center mb-3">
-                            <i class="bi bi-tools fs-3"></i>
+                        <div class="bg-primary-subtle text-primary p-3 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                            <i class="bi bi-tools fs-2"></i>
                         </div>
-                        <h2 class="h5 card-title text-dark font-weight-bold mb-2">Technical Support</h2>
-                        <p class="card-text text-muted small mb-4">Schedule equipment maintenance, request repairs, or get technical assistance.</p>
+                        <h2 class="h5 fw-bold text-dark mb-2">Technical Support</h2>
+                        <p class="text-secondary small mb-4">Schedule equipment maintenance, request on-site repairs, or connect with technical specialists.</p>
                     </div>
-                    <button class="btn btn-primary w-100" onclick="handleTechSupport()">
+                    <button class="btn btn-primary btn-lg w-100" onclick="handleTechSupport()">
                         Technical Support
                     </button>
                 </div>
@@ -77,6 +94,16 @@
 
         </div>
     </main>
+
+    
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <div class="container">
+            <p class="small mb-0">&copy; 2026 DAISON INDUSTRIES. All rights reserved.</p>
+        </div>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
     
     <script>
