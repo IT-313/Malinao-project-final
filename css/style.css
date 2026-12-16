@@ -1,11 +1,27 @@
+/* Desktop and general styles */
 h1 {
   color: green;
 }
 
-button {
+button.btn {
   background-color: red;
   color: white;
   border: none;
   padding: 10px 20px;
   border-radius: 5px;
+}
+
+/* Mobile version */
+@media screen and (max-width: 768px) {
+  body,
+  .bg-light {
+    background-color: blue !important;
+  }
+
+  header h1,
+  header p,
+  main h2,
+  main .text-secondary {
+    color: white !important;
+  }
 }
